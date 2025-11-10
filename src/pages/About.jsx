@@ -7,6 +7,7 @@ export default function About() {
       <Typography variant="h5" fontWeight="bold" gutterBottom>
         About Page
       </Typography>
+
       <Typography color="text.secondary">
         This project demonstrates a simple React dashboard with breadcrumbs.
       </Typography>
